@@ -27,16 +27,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Sample product data (replace with your actual data or API call)
     const sampleProducts = [
-        { id: 1, name: 'Wireless Headphones', category: 'Electronics', price: 99.99, rating: 4.5, image: 'https://via.placeholder.com/300' },
-        { id: 2, name: 'Smart Watch', category: 'Electronics', price: 199.99, rating: 4.2, image: 'https://via.placeholder.com/300' },
-        { id: 3, name: 'Running Shoes', category: 'Sports', price: 79.99, rating: 4.7, image: 'https://via.placeholder.com/300' },
-        { id: 4, name: 'Coffee Maker', category: 'Home', price: 49.99, rating: 4.0, image: 'https://via.placeholder.com/300' },
-        { id: 5, name: 'Backpack', category: 'Fashion', price: 39.99, rating: 4.3, image: 'https://via.placeholder.com/300' },
-        { id: 6, name: 'Yoga Mat', category: 'Sports', price: 29.99, rating: 4.1, image: 'https://via.placeholder.com/300' },
-        { id: 7, name: 'Blender', category: 'Home', price: 59.99, rating: 3.9, image: 'https://via.placeholder.com/300' },
-        { id: 8, name: 'Desk Lamp', category: 'Home', price: 24.99, rating: 4.4, image: 'https://via.placeholder.com/300' },
-        { id: 9, name: 'T-Shirt', category: 'Fashion', price: 19.99, rating: 3.8, image: 'https://via.placeholder.com/300' },
-        { id: 10, name: 'Phone Case', category: 'Electronics', price: 14.99, rating: 4.0, image: 'https://via.placeholder.com/300' },
+        { id: 1, name: 'Wireless Headphones', category: 'Electronics', price: 99.99, rating: 4.5, image: 'https://unsplash.com/photos/man-wearing-white-crew-neck-t-shirts-WWesmHEgXDs' },
+        { id: 2, name: 'Smart Watch', category: 'Electronics', price: 199.99, rating: 4.2, image: 'https://unsplash.com/photos/person-wearing-apple-watch-at-1424-0vsk2_9dkqo' },
+        { id: 3, name: 'Running Shoes', category: 'Sports', price: 79.99, rating: 4.7, image: 'https://unsplash.com/photos/various-colorful-sports-shoes-laid-on-sand-beach-background-studio-shot-flat-lay-ft2UhxkefwE' },
+        { id: 4, name: 'Coffee Maker', category: 'Home', price: 49.99, rating: 4.0, image: 'https://unsplash.com/photos/black-and-silver-coffee-maker-xPSBoaJNs2g' },
+        { id: 5, name: 'Backpack', category: 'Fashion', price: 39.99, rating: 4.3, image: 'https://unsplash.com/photos/blue-backpack-_H0fjILH5Vw' },
+        { id: 6, name: 'Yoga Mat', category: 'Sports', price: 29.99, rating: 4.1, image: 'https://unsplash.com/photos/a-yoga-mat-with-two-blocks-on-top-of-it-b8Q5fHBsyik' },
+        { id: 7, name: 'Blender', category: 'Home', price: 59.99, rating: 3.9, image: 'https://unsplash.com/photos/clear-glass-pitcher-with-sliced-fruits-LbJ_jSAepKM' },
+        { id: 8, name: 'Desk Lamp', category: 'Home', price: 24.99, rating: 4.4, image: 'https://unsplash.com/photos/red-and-silver-table-lamp-at5-1nW3UCY' },
+        { id: 9, name: 'T-Shirt', category: 'Fashion', price: 19.99, rating: 3.8, image: 'https://unsplash.com/photos/man-wearing-white-crew-neck-t-shirts-WWesmHEgXDs' },
+        { id: 10, name: 'Phone Case', category: 'Electronics', price: 14.99, rating: 4.0, image: 'https://unsplash.com/photos/four-assorted-color-iphone-x-cases-FQXbLmlmvWY' },
     ];
 
     // Initialize the app
