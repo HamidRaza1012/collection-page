@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Product collection with advanced filtering and sorting options">
+  <title>Product Collection - Filter & Sort</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="antialiased bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-200">
+  <div class="grid grid-cols-1 md:grid-cols-12 h-full gap-4 px-4 md:px-6">
+    <!-- Sidebar Filters -->
+    <aside class="md:col-span-2 space-y-4 px-2 mt-5">
+      <!-- Search Bar -->
+      <div class="mb-6">
+        <label for="searchInput" class="sr-only">Search products</label>
+        <div class="relative">
+          <input type="text" id="searchInput" placeholder="Search products..."
+            class="w-full px-4 py-2 rounded-full border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-600 bg-white dark:bg-gray-800">
+          <button id="searchButton" aria-label="Search" class="absolute right-3 top-2 text-gray-500 hover:text-blue-600 dark:hover:text-blue-400">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Filter -->
+      <section class="p-4 space-y-3 panel border rounded-lg dark:border-gray-700" aria-labelledby="categoryHeading">
+        <h2 id="categoryHeading" class="font-medium">Categories</h2>
+        <div id="categoryFilter" class="space-y-2">
+          <!-- Category checkboxes will be inserted here -->
+        </div>
+      </section>
+
+      <!-- Price Filter -->
+      <section class="p-4 space-y-3 panel border rounded-lg dark:border-gray-700" aria-labelledby="priceHeading">
+        <h2 id="priceHeading" class="font-medium">Price Range</h2>
+        <div id="priceFilter">
+          <!-- Price range slider will be inserted here -->
+        </div>
+      </section>
+
+      <!-- Rating Filter -->
+      <section class="p-4 space-y-3 panel border rounded-lg dark:border-gray-700" aria-labelledby="ratingHeading">
+        <h2 id="ratingHeading" class="font-medium">Rating</h2>
+        <div id="ratingFilter" class="space-y-2">
+          <!-- Rating options will be inserted here -->
+        </div>
+      </section>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="md:col-span-10 pt-3">
+      <!-- Applied Filters and Sort -->
+      <div class="grid grid-cols-1 md:grid-cols-12 items-start gap-4">
+        <div class="md:col-span-9" id="appliedFilters">
+          <!-- Applied filter chips will be inserted here -->
+        </div>
+        <div class="md:col-span-3">
+          <div class="flex flex-wrap items-center justify-end gap-3">
+            <button id="themeToggle" aria-pressed="false"
+              class="control border text-sm rounded-md px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-neutral-600 dark:focus:ring-neutral-400 flex items-center gap-2 bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600"
+              title="Toggle theme">
+              <span id="themeIcon" aria-hidden="true">🌙</span>
+              <span class="sr-only sm:not-sr-only">Theme</span>
+            </button>
+            
+            <div class="flex items-center gap-2">
+              <label for="itemsPerPageSelect" class="text-sm text-gray-600 dark:text-gray-400">Show</label>
+              <select id="itemsPerPageSelect"
+                class="control border text-sm rounded-md px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-neutral-600 dark:focus:ring-neutral-400 bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600">
+                <option value="4">4</option>
+                <option value="8" selected>8</option>
+                <option value="12">12</option>
+              </select>
+            </div>
+            
+            <div class="flex items-center gap-2">
+              <label for="sortSelect" class="text-sm text-gray-600 dark:text-gray-400">Sort by</label>
+              <select id="sortSelect"
+                class="control border text-sm rounded-md px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-neutral-600 dark:focus:ring-neutral-400 bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600">
+                <option value="RatingHighToLow">Rating: High to Low</option>
+                <option value="RatingLowToHigh">Rating: Low to High</option>
+                <option value="PriceHighToLow">Price: High to Low</option>
+                <option value="PriceLowToHigh">Price: Low to High</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-b border-gray-200 dark:border-gray-700 py-2 my-2"></div>
+      
+      <div id="resultsCount" class="text-sm text-gray-500 dark:text-gray-400 mt-1"></div>
+
+      <!-- Products Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mt-4" id="productsGrid">
+        <!-- Product cards will be inserted here -->
+      </div>
+      
+      <nav id="pagination" class="mt-6 flex items-center justify-center gap-2" aria-label="Pagination"></nav>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
